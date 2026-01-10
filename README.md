@@ -55,7 +55,7 @@ AMCFV/
 |── main.py
 ```
 
-    🔒 Os arquivos .json reais contendo dados do usuário são gerados automaticamente na primeira execução e não são versionados.
+🔒 Os arquivos .json reais contendo dados do usuário são gerados automaticamente na primeira execução e não são versionados.
 
 ▶️ Como Executar o Projeto (Modo Desenvolvimento)
 1️⃣ Clonar o repositório
