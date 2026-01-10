@@ -59,18 +59,18 @@ AMCFV/
 
 ▶️ Como Executar o Projeto (Modo Desenvolvimento)
 1️⃣ Clonar o repositório
-
+```text
 git clone git@github.com:CesarAugustoGP/AMCFV.git
 cd AMCFV
-
+```
 2️⃣ Instalar dependências
-
+```text
 pip install kivy
-
+```
 3️⃣ Executar o aplicativo
-
+```text
 python Main.py
-
+```
 🧪 Testes
 
 Os testes do projeto são realizados por meio da execução direta do aplicativo e validação das funcionalidades principais, como:
@@ -86,9 +86,9 @@ Os testes do projeto são realizados por meio da execução direta do aplicativo
 📦 Geração de Executável (.exe)
 
 Para gerar o executável no Windows:
-
+```text
 pyinstaller Main.py --onefile --windowed
-
+```
 O arquivo final será gerado na pasta dist/.
 📦 Geração de APK (Android / Play Store)
 
@@ -102,10 +102,10 @@ Requisitos:
     Buildozer instalado
 
 Comandos básicos:
-
+```text
 buildozer init
 buildozer -v android debug
-
+```
 O APK gerado poderá ser instalado manualmente ou preparado para publicação na Google Play Store.
 📌 Diretrizes para Publicação na Play Store
 
